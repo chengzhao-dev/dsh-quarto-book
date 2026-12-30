@@ -26,7 +26,7 @@ dsh-quarto-book/
 └── tests/                  #/ 工具测试
 ```
 
-安装与加载需要 Node.js 22 与 DSH 0.2.1-rc.1 及以上（<0.3.0-0）；`src/`、`tests/`、`scripts/` 和 `docs/` 都不进 npm 包，发布包加载编译后的 `lib/`。
+安装与加载需要 Node.js 22 与 DSH 0.4.0-rc.2 及以上（<0.5.0-0）；`src/`、`tests/`、`scripts/` 和 `docs/` 都不进 npm 包，发布包加载编译后的 `lib/`。
 
 发布包内容由 `package.json` 的 `files` 白名单决定：白名单列出 `skills` 后，技能目录下的文件会整棵进包，白名单之外的文件不进包。Python 缓存因此要在白名单里显式排除（`!**/__pycache__`、`!**/*.pyc`），`scripts/checking-skill-links.mjs` 也会在技能目录出现已跟踪的 `__pycache__` 或 `.pyc` 时报错。
 

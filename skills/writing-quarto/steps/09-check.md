@@ -73,7 +73,7 @@
 
 ### 情况：没有 DSH 工具
 
-会话里没有 `quarto_render_check` 时，说明插件没有加载，或宿主版本低于 `docs/versioning.md` 的兼容下限（`>=0.2.1-rc.1 <0.3.0-0`）。停住并报告，不改回手跑 `quarto render`。
+会话里没有 `quarto_render_check` 时，说明插件没有加载，或宿主版本低于 `docs/versioning.md` 的兼容下限（`>=0.4.0-rc.2 <0.5.0-0`）。停住并报告，不改回手跑 `quarto render`。
 
 ## 完成判据
 
